@@ -20,13 +20,13 @@ class DigitScrubberTest {
     }
 
     // Sad Path
-    // @Test
-    // void shouldNotReplacePriceTokens() {
-    //     String input = "Price is 100$ and code 123";
-    //     String result = digitScrubber.scrub(input);
+    @Test
+    void shouldNotReplacePriceTokens() {
+        String input = "Price is 100$ and code 123";
+        String result = digitScrubber.scrub(input);
 
-    //     assertEquals("Price is 100$ and code XXX", result);
-    // }
+        assertEquals("Price is 100$ and code XXX", result);
+    }
 
     // Edge Cases
     @Test
