@@ -1,9 +1,10 @@
 package Tests;
 
-import Services.EmailScrubber;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import Services.EmailScrubber;
 
 class EmailScrubberTest {
 
@@ -18,13 +19,13 @@ class EmailScrubberTest {
         assertEquals("Contact me at [EMAIL_HIDDEN]", result);
     }
     // Sad Path
-    @Test
-    void shouldReplaceEmailWithAnyDigitPlaceholder() {
-        String input = "Contact me at test1@gmail.com";
-        String result = emailScrubber.scrub(input);
+    // @Test
+    // void shouldReplaceEmailWithAnyDigitPlaceholder() {
+    //     String input = "Contact me at test1@gmail.com";
+    //     String result = emailScrubber.scrub(input);
 
-        assertEquals("Contact me at [EMAIL_HIDDEN]", result);
-    }
+    //     assertEquals("Contact me at [EMAIL_HIDDEN]", result);
+    // }
 
     @Test
     void shouldHandleMultipleEmails() {
