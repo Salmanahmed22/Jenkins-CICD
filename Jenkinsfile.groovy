@@ -10,7 +10,7 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git branch: 'main', url: 'https://github.com/Salmanahmed22/junit-mocks-assignment.git'
+                git branch: 'main', url: 'https://github.com/Salmanahmed22/Jenkins-CICD.git'
             }
         }
 
